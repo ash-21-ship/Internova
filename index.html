@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Internova — Your next chapter starts here</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="announcement">
+        <span>THE CAMPUS-TO-CAREER CLUB</span>
+        <span>MAKE YOUR NEXT MOVE COUNT ↗</span>
+    </div>
+
+    <header>
+        <a href="#" class="logo" onclick="showPage('landing')">
+            internova<span>®</span>
+        </a>
+
+        <button class="menu-btn" onclick="showPage('roles')">
+            GET STARTED ↗
+        </button>
+    </header>
+
+    <!-- LANDING PAGE -->
+
+    <main id="landing" class="page active">
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="kicker">
+                    <span class="dot"></span>
+                    YOUR INTERNSHIP JOURNEY STARTS HERE
+                </p>
+
+                <h1>
+                    YOUR NEXT<br>
+                    <span>CHAPTER</span><sup>®</sup><br>
+                    STARTS HERE.
+                </h1>
+
+                <p class="hero-description">
+                    From “I'm looking” to “I did that.”<br>
+                    One place for every step of your internship story.
+                </p>
+
+                <button class="round-link" onclick="showPage('roles')">
+                    START YOUR<br>JOURNEY ↘
+                </button>
+
+                <div class="hero-sticker">
+                    <span>LESS</span>
+                    <span>WAITING.</span>
+                    <span>MORE</span>
+                    <span>DOING.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="ticker">
+            <div class="ticker-track">
+                DISCOVER ✳ APPLY ✳ LEARN ✳ LEVEL UP ✳ REPEAT ✳
+                DISCOVER ✳ APPLY ✳ LEARN ✳ LEVEL UP ✳ REPEAT ✳
+            </div>
+        </div>
+
+        <section class="journey section-pad">
+
+            <p class="section-label">01 / YOUR JOURNEY</p>
+
+            <h2>
+                EVERY BIG THING<br>
+                STARTS WITH A <span>FIRST STEP.</span>
+            </h2>
+
+            <p class="section-description">
+                Find opportunities, apply with confidence,
+                and keep track of your career journey.
+            </p>
+
+            <div class="journey-grid">
+
+                <div class="journey-card peach">
+                    <span>01 / DISCOVER</span>
+                    <h3>FIND<br>YOUR THING.</h3>
+                    <p>Explore internship opportunities.</p>
+                </div>
+
+                <div class="journey-card pink">
+                    <span>02 / APPLY</span>
+                    <h3>MAKE<br>YOUR MOVE.</h3>
+                    <p>Apply for the right opportunity.</p>
+                </div>
+
+                <div class="journey-card yellow">
+                    <span>03 / GROW</span>
+                    <h3>GET<br>OUT THERE.</h3>
+                    <p>Learn, build and gain experience.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="color-strip">
+
+            <div class="strip peach">
+                <span>01 / START</span>
+                <h3>MAKE</h3>
+            </div>
+
+            <div class="strip pink">
+                <span>02 / MOVE</span>
+                <h3>YOUR</h3>
+            </div>
+
+            <div class="strip yellow">
+                <span>03 / WAY</span>
+                <h3>OWN</h3>
+            </div>
+
+            <div class="strip blue">
+                <span>04 / WHAT'S</span>
+                <h3>INTO</h3>
+            </div>
+
+            <div class="strip lilac">
+                <span>05 / NEXT</span>
+                <h3>NEXT</h3>
+            </div>
+
+        </section>
+
+        <section class="final-section">
+
+            <p>THE NEXT CHAPTER IS YOURS TO WRITE</p>
+
+            <h2>
+                READY WHEN<br>
+                <span>YOU ARE.</span>
+            </h2>
+
+            <button class="dark-button" onclick="showPage('roles')">
+                LET'S GET STARTED ↗
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- ROLE SELECTION -->
+
+    <main id="roles" class="page section-pad">
+
+        <p class="section-label">02 / SELECT YOUR ROLE</p>
+
+        <h2 class="page-heading">
+            WHO'S<br>
+            <span>JOINING US?</span>
+        </h2>
+
+        <p class="section-description">
+            Choose your role to continue.
+        </p>
+
+        <div class="role-grid">
+
+            <div class="role-card" onclick="selectRole('student')">
+                <span>01 / STUDENT</span>
+                <h3>READY TO<br>GET STARTED?</h3>
+                <p>Find internships and manage your applications.</p>
+                <span class="arrow">↗</span>
+            </div>
+
+            <div class="role-card teacher-card" onclick="selectRole('teacher')">
+                <span>02 / TEACHER</span>
+                <h3>HERE TO<br>GUIDE?</h3>
+                <p>Review applications and support students.</p>
+                <span class="arrow">↗</span>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- LOGIN PAGE -->
+
+    <main id="login" class="page section-pad">
+
+        <p class="section-label">03 / LOGIN</p>
+
+        <h2 class="page-heading">
+            WELCOME<br>
+            <span>BACK.</span>
+        </h2>
+
+        <div class="login-box">
+
+            <p id="roleText">Login to continue</p>
+
+            <form onsubmit="loginUser(event)">
+
+                <label for="username">YOUR NAME</label>
+                <input type="text" id="username" placeholder="Enter your name" required>
+
+                <label for="email">EMAIL ADDRESS</label>
+                <input type="email" id="email" placeholder="you@example.com" required>
+
+                <button class="dark-button" type="submit">
+                    ENTER INTERNOVA ↗
+                </button>
+
+            </form>
+
+            <p class="demo-note">
+                Demo login — no password required.
+            </p>
+
+        </div>
+
+    </main>
+
+    <!-- STUDENT DASHBOARD -->
+
+    <main id="studentDashboard" class="page section-pad">
+
+        <div class="dashboard-top">
+            <div>
+                <p class="section-label">YOUR SPACE / STUDENT</p>
+                <h2 class="page-heading">
+                    HEY, <span id="studentName">STUDENT</span>!
+                </h2>
+            </div>
+
+            <button class="outline-button" onclick="logout()">
+                LOG OUT ↗
+            </button>
+        </div>
+
+        <p class="section-description">
+            Your next opportunity could be right here.
+        </p>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span>AVAILABLE</span>
+                <h3>03</h3>
+                <p>Internships</p>
+            </div>
+
+            <div class="stat-card">
+                <span>YOUR APPLICATIONS</span>
+                <h3 id="applicationCount">00</h3>
+                <p>Submitted</p>
+            </div>
+        </div>
+
+        <h2 class="dashboard-heading">FIND YOUR NEXT MOVE.</h2>
+
+        <div id="internshipList" class="internship-list"></div>
+
+        <h2 class="dashboard-heading">MY APPLICATIONS</h2>
+
+        <div id="myApplications" class="application-list"></div>
+
+    </main>
+
+    <!-- TEACHER DASHBOARD -->
+
+    <main id="teacherDashboard" class="page section-pad">
+
+        <div class="dashboard-top">
+            <div>
+                <p class="section-label">YOUR SPACE / TEACHER</p>
+                <h2 class="page-heading">
+                    STUDENT<br><span>PROGRESS.</span>
+                </h2>
+            </div>
+
+            <button class="outline-button" onclick="logout()">
+                LOG OUT ↗
+            </button>
+        </div>
+
+        <p class="section-description">
+            Review applications and support student success.
+        </p>
+
+        <h2 class="dashboard-heading">APPLICATIONS TO REVIEW</h2>
+
+        <div id="teacherApplications" class="application-list"></div>
+
+    </main>
+
+    <footer>
+        <a href="#" class="logo" onclick="showPage('landing')">
+            internova<span>®</span>
+        </a>
+
+        <p>YOUR NEXT CHAPTER STARTS HERE.</p>
+
+        <span>© 2026 INTERNOVA</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
